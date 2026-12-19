@@ -560,17 +560,21 @@
       <div class="vista-cabecera">
         <div>
           <h2>Incidentes</h2>
-          <p>Inundaciones, deslizamientos y socavones que sí ocurrieron en el Ecuador, con su fotografía. También puede reportar un incidente sobre el mapa del escenario.</p>
+          <p>Inundaciones, deslizamientos y socavones que sí ocurrieron en el Ecuador, con su lugar y sus fuentes. También puede reportar un incidente sobre el mapa del escenario.</p>
         </div>
         <button class="boton primario" id="boton-reportar">+ Reportar incidente</button>
       </div>
       <section class="casos-reales" aria-labelledby="titulo-casos-reales">
         <div class="casos-cabecera">
           <h3 id="titulo-casos-reales">Casos reales en Ecuador</h3>
-          <p>Son de consulta: no forman parte de la simulación ni cambian el riesgo de ningún sector. Toque una foto para verla en grande.</p>
+          <p>Son de consulta: no forman parte de la simulación ni cambian el riesgo de ningún sector. Toque una foto o un mapa para verlo en grande.</p>
         </div>
-        <div class="lista-casos-reales" id="lista-casos-reales" role="list"></div>
-        <p class="casos-nota">Imágenes de Wikimedia Commons, usadas según la licencia indicada en cada una. El lugar, la fecha y lo ocurrido salen de la descripción de cada fotografía.</p>
+        <h4 class="casos-grupo" id="titulo-casos-2026">Incidentes de 2026</h4>
+        <p class="casos-balance" id="casos-2026-balance"></p>
+        <div class="lista-casos-reales" id="lista-casos-2026" role="list" aria-labelledby="titulo-casos-2026"></div>
+        <h4 class="casos-grupo" id="titulo-casos-anteriores">Años anteriores</h4>
+        <div class="lista-casos-reales" id="lista-casos-reales" role="list" aria-labelledby="titulo-casos-anteriores"></div>
+        <p class="casos-nota">Las fotos son de Wikimedia Commons y de la Presidencia de la República, y se usan según la licencia indicada en cada una. Donde no hay una foto de uso libre se muestra el lugar en el mapa, y los enlaces de «Fuentes» llevan a la noticia con sus imágenes.</p>
       </section>
       <details class="reportes-escenario" id="reportes-escenario">
         <summary>Reportes de este escenario <span id="total-reportes"></span></summary>
@@ -596,6 +600,7 @@
       </details>
       <dialog class="dialogo dialogo-caso" id="dialogo-caso" aria-labelledby="caso-ampliado-titulo">
         <img id="caso-ampliado-foto" src="" alt="">
+        <div id="caso-ampliado-mapa" class="caso-ampliado-mapa" role="img" aria-label="Mapa satelital con el lugar del hecho" hidden></div>
         <div class="caso-ampliado-pie">
           <div>
             <strong id="caso-ampliado-titulo"></strong>
