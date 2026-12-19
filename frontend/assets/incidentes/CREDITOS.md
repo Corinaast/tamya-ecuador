@@ -1,8 +1,12 @@
 # Créditos de las fotografías de «Casos reales en Ecuador»
 
-Todas las imágenes vienen de Wikimedia Commons y se usan según la licencia que allí se indica.
-Se redujeron a 1280 píxeles de ancho y se guardaron en JPEG; no se retocaron ni recortaron.
-Los datos de cada caso (lugar, fecha y qué pasó) salen de la descripción del propio archivo.
+Las imágenes vienen de Wikimedia Commons y de la cuenta de Flickr de la Presidencia de la República
+del Ecuador, y se usan según la licencia que allí se indica. Se redujeron a un máximo de 1280 píxeles
+de ancho y se guardaron en JPEG; no se retocaron ni recortaron.
+Los datos de los casos anteriores a 2026 salen de la descripción del propio archivo. Los de 2026 salen
+de las noticias y del informe oficial enlazados en «Fuentes», dentro de cada tarjeta.
+Los casos sin foto de licencia libre muestran el lugar en el mapa satelital de Esri. Las fotos de la
+prensa no se copiaron porque tienen derechos de autor.
 
 | Archivo | Qué muestra | Autor | Licencia | Original |
 |---|---|---|---|---|
@@ -14,5 +18,7 @@ Los datos de cada caso (lugar, fecha y qué pasó) salen de la descripción del 
 | `babahoyo-el-nino.jpg` | Babahoyo (Los Ríos) inundada en un fenómeno de El Niño; 1980 según quien la publicó | Etinar | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Babahoyo_en_el_Fen%C3%B3meno_del_Ni%C3%B1o.jpg |
 | `manabi-2025-copernicus.jpg` | Zonas inundadas en Manabí del 24-02 al 02-03-2025 | Unión Europea, datos del Servicio de Gestión de Emergencias de Copernicus | Uso libre con atribución | https://commons.wikimedia.org/wiki/File:Flooding_in_Ecuador_(Copernicus_2025-03-04).png |
 | `guayas-los-rios-2026-copernicus.jpg` | Inundación a orillas del río Babahoyo (Guayas y Los Ríos), 03-03-2026 | Unión Europea, imágenes Copernicus Sentinel-1 | Uso libre con atribución | https://commons.wikimedia.org/wiki/File:Flooding_in_the_Guayas_and_Los_R%C3%ADos_Provinces,_Ecuador_(Copernicus_2026-03-09).png |
+| `san-vicente-2026-calle.jpg` | Calle de San Vicente (Manabí) después del aluvión, 08-12-2026 | Presidencia de la República del Ecuador | Dominio público | https://www.flickr.com/photos/presidenciaecuador/55698102830/ |
+| `babahoyo-2026-copernicus.jpg` | Inundación alrededor de Babahoyo (Los Ríos), 16-11-2026 | Unión Europea, imágenes Copernicus Sentinel-2 | Uso libre con atribución | https://commons.wikimedia.org/wiki/File:Heavy_rainfall_triggers_floods_across_western_Ecuador_(Copernicus_2026-11-19).webp |
 
 Licencia CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/deed.es
